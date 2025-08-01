@@ -1,0 +1,22 @@
+{
+  "name": "FinAppFramework",
+  "version": "0.0.1",
+  "summary": "Framework de componentes e utilitários para o Desafio de App Financeiro da trilha de iOS com Swift da Rocketseat.",
+  "description": "O FinAppFramework oferece componentes visuais, temas e utilitários para acelerar o desenvolvimento de apps financeiros em Swift.",
+  "homepage": "https://github.com/caiorodrigues/FinAppFramework",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Seu Nome": "caiorodrigues@hotmail.com"
+  },
+  "source": {
+    "git": "https://github.com/caiorodrigues/FinAppFramework.git",
+    "tag": "0.0.1"
+  },
+  "source_files": "FinAppFramework/Source/**/*.{swift,h}",
+  "platforms": {
+    "ios": "15.0"
+  }
+}

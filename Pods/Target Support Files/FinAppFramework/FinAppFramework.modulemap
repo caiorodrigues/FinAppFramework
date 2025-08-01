@@ -1,0 +1,6 @@
+framework module FinAppFramework {
+  umbrella header "FinAppFramework-umbrella.h"
+
+  export *
+  module * { export * }
+}

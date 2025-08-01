@@ -1,0 +1,16 @@
+PODS:
+  - FinAppFramework (0.0.1)
+
+DEPENDENCIES:
+  - FinAppFramework (from `.`)
+
+EXTERNAL SOURCES:
+  FinAppFramework:
+    :path: "."
+
+SPEC CHECKSUMS:
+  FinAppFramework: 4b3e68c2648c002af80b1669a31e71dfa6ad3ff0
+
+PODFILE CHECKSUM: 24076d07954d89faf0dd97e6e9769540c87c1e7f
+
+COCOAPODS: 1.16.2
